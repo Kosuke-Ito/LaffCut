@@ -1,8 +1,11 @@
 minimumReleaseAge: 2880
 
 overrides:
-  vite: ^8.2.2
-  qs: ">=6.16.0"
-  minimatch@9: "^9.0.9"
-  sharp: ">=0.35.4"
   glob@7: ">=14.0.6"
+  minimatch@10: ">=11.0.8"
+  minimatch@9: ">=11.0.8"
+  qs: ">=6.16.0"
+  sharp: ">=0.35.4"
+  vite: ^8.2.2
+patchedDependencies:
+  '@react-router/fs-routes@8.5.3': patches/@react-router__fs-routes@8.5.3.patch

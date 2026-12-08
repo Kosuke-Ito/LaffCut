@@ -1,1 +1,7 @@
 minimumReleaseAge: 2880
+
+overrides:
+  vite: ^8.2.2
+  qs: ">=6.16.0"
+  minimatch@9: ">=9.0.9"
+  sharp: ">=0.35.4"

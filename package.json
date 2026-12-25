@@ -49,7 +49,16 @@
     "vitest": "^5.1.2",
     "wrangler": "^4.176.0"
   },
-  "pnpm": {    "patchedDependencies": {      "@react-router/fs-routes@8.5.5": "patches/@react-router__fs-routes@8.5.5.patch"    }  },  "engines": {
+  "pnpm": {
+    "patchedDependencies": {
+      "@react-router/fs-routes@8.5.5": "patches/@react-router__fs-routes@8.5.5.patch"
+    },
+    "overrides": {
+      "semver@>=6 <6.3.2": "^6.3.2",
+      "semver@>=7 <7.8.6": "^7.8.6"
+    }
+  },
+  "engines": {
     "node": ">=20.0.0"
   }
 }

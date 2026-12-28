@@ -13,14 +13,14 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.15",
-    "@ffmpeg/util": "^0.12.2",
+    "@ffmpeg/ffmpeg": "^0.13.0",
+    "@ffmpeg/util": "^0.13.0",
     "@react-router/fs-routes": "^8.5.5",
     "@react-router/node": "^8.5.5",
     "@react-router/serve": "^8.5.5",
-    "chart.js": "^4.6.3",
-    "isbot": "^5.2.6",
-    "lucide-react": "^1.94.0",
+    "chart.js": "^4.6.4",
+    "isbot": "^5.2.8",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-chartjs-2": "^6.0.2",
     "react-dom": "^19.3.1",
@@ -44,10 +44,10 @@
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "^5.1.2",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "pnpm": {    "patchedDependencies": {      "@react-router/fs-routes@8.5.5": "patches/@react-router__fs-routes@8.5.5.patch"    }  },  "engines": {
     "node": ">=20.0.0"

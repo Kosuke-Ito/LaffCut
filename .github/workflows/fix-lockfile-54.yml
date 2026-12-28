@@ -1,0 +1,39 @@
+name: Fix lockfile 54 (temporary)
+
+on:
+  push:
+    branches:
+      - dependabot/npm_and_yarn/react-chartjs-2-6.0.2
+    paths:
+      - .github/workflows/fix-lockfile-54.yml
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+      - name: Merge main, regenerate lockfile and commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git merge origin/main --no-commit --no-ff || true
+          git diff --name-only --diff-filter=U
+          git checkout --theirs pnpm-lock.yaml
+          pnpm install --no-frozen-lockfile --ignore-scripts
+          git status --short
+          rm .github/workflows/fix-lockfile-54.yml
+          git add -A
+          git commit -m "fix: merge main and regenerate pnpm lockfile"
+          git push origin HEAD:dependabot/npm_and_yarn/react-chartjs-2-6.0.2
